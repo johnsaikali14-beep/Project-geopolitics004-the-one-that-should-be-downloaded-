@@ -1,1 +1,2 @@
-# Project-geopolitics004-the-one-that-should-be-downloaded-
+Project Geopolitics 
+A Pretty Good Grand Strategy ( or just strategy ) game
